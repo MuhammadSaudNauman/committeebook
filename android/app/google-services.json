@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "570069979461",
+    "project_id": "committeebook-fad9d",
+    "storage_bucket": "committeebook-fad9d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:570069979461:android:502f10a29a2df35dcdae2c",
+        "android_client_info": {
+          "package_name": "com.saud.committeebook"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "570069979461-qp890o9t02iegfdhens7nljjgk0sliea.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrsKVFZLq5xY5KtUHmvUzWyIHHaAp091U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "570069979461-qp890o9t02iegfdhens7nljjgk0sliea.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
